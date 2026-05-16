@@ -138,3 +138,6 @@ These derived fields make the SQL queries easier to read and suitable for dashbo
 - Results show association, not causation.
 - EAP access is binary; the data does not show EAP utilization, quality, or timing.
 # Healthcare-Workforce-Mental-Health-SQL-Project
+
+#Author
+Imtiyaj Ali Shaikh
