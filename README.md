@@ -139,5 +139,5 @@ These derived fields make the SQL queries easier to read and suitable for dashbo
 - EAP access is binary; the data does not show EAP utilization, quality, or timing.
 # Healthcare-Workforce-Mental-Health-SQL-Project
 
-#Author
+## Author
 Imtiyaj Ali Shaikh
